@@ -4,7 +4,7 @@ This is the code for my personal portfolio. To see it, visit the site:
 
 ### 👉 [ahmedalluqmani.com](https://ahmedalluqmani.com)
 
-[![ahmedalluqmani.com](docs/preview.jpg)](https://ahmedalluqmani.com)
+[![ahmedalluqmani.com](docs/preview.png)](https://ahmedalluqmani.com)
 
 AI engineer: I build AI and bridge it to business. The site has my experience, projects, awards and CV.
 
