@@ -75,6 +75,7 @@ export const experience = [
 ]
 
 // media.type: 'video' (plays only when the card is active and in view) or 'image'
+// media.fit: 'contain' shows the whole picture on media.bg instead of filling and cropping the frame
 export const projects = [
   {
     title: 'SpokenMap',
@@ -86,6 +87,43 @@ export const projects = [
     links: [
       { label: 'Watch demo', href: '/media/spokenmap.mp4' },
       { label: 'LinkedIn post', href: 'https://lnkd.in/p/d6GV7KgK' },
+    ],
+  },
+  {
+    title: 'LamH — لمح',
+    meta: 'Tuwaiq capstone · 2026',
+    media: { type: 'video', src: '/media/lamh.mp4', poster: '/media/lamh-poster.jpg', fit: 'contain', bg: '#1C2218' },
+    hook: 'From just a room, to your room.',
+    desc: 'An AI interior designer for Saudi homes. Measure a room, add a few photos and show your taste; a team of LangGraph agents picks real furniture from Saudi stores that actually fits, shows it in 3D and on your own walls, and hands you a priced shopping list. Team of four; I built the LangGraph architecture, the backend and API, and the taste input that turns palettes and inspiration images into one Style DNA.',
+    tags: ['LangGraph', 'FastAPI', 'CLIP', 'YOLO', 'Next.js'],
+    links: [
+      { label: 'Open the app', href: 'https://ghurfa-flax.vercel.app' },
+      { label: 'Watch demo', href: 'https://drive.google.com/file/d/1DUOjPoqMQVKMTTHNIhVF8Da_8Sas-8aY/view' },
+      { label: 'Code', href: 'https://github.com/Ahmed-log11/ghurfa' },
+    ],
+  },
+  {
+    title: 'Munsit — منصت',
+    meta: 'Telethon · 3rd place · 2026',
+    media: { type: 'image', src: '/media/munsit-telethon.jpg', alt: 'The Munsit team on stage at Telethon 2026 with the third-place cheque' },
+    hook: 'Hear every customer. Fix what makes them leave.',
+    desc: 'A multi-agent system for telecom customer loyalty. It reads thousands of real customer posts in Saudi dialect, finds the problems behind them, and routes each one to AI department agents that propose fixes, while a finance agent checks the cost and a human approves. Won third place at Telethon 2026, the first telecom solutions hackathon. Team of three; I was the AI engineer.',
+    tags: ['LangGraph', 'MCP', 'BERTopic', 'pgvector', 'React'],
+    links: [
+      { label: 'Open the demo', href: 'https://munsit-tawny.vercel.app' },
+      { label: 'Code', href: 'https://github.com/Ahmed-log11/munsit' },
+    ],
+  },
+  {
+    title: 'Kanaf — كنف',
+    meta: 'Tuwaiq · Computer vision · 2026',
+    media: { type: 'image', src: '/media/kanaf.jpg', alt: 'Four Kanaf app screens: today, moments, PDF report and Ask' },
+    hook: 'Your child’s day, clearly.',
+    desc: 'A home camera turned into one dashboard for parents: screen time on every screen, movement, and safety alerts for falls, danger zones and fights, each saved as a short clip to review. Built in five days by a team of four. The idea was mine, and I owned the frontend, backend API, database, integration and deployment.',
+    tags: ['YOLO11', 'ByteTrack', 'FastAPI', 'Supabase', 'React'],
+    links: [
+      { label: 'Open the app', href: 'https://kanaf-sa.vercel.app' },
+      { label: 'Code', href: 'https://github.com/Ahmed-log11/Kanaf' },
     ],
   },
   {
@@ -141,6 +179,13 @@ export const awards = [
     title: 'Aramco Consulting Championship',
     by: 'Finalist · in partnership with EY, Deloitte & Roland Berger',
     wide: true,
+  },
+  {
+    type: 'Hackathon',
+    year: 'Dec 2026',
+    big: '3rd place',
+    title: 'Telethon 2026',
+    by: 'Telecom solutions hackathon · SAR 10,000 prize · Munsit',
   },
   {
     type: 'Certification',

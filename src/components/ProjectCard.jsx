@@ -6,18 +6,20 @@ const positions = {
 }
 
 function Media({ media, title, playing }) {
-  const fill = 'absolute inset-0 h-full w-full object-cover'
+  const contain = media.fit === 'contain'
+  const fill = `absolute inset-0 h-full w-full ${contain ? 'object-contain' : 'object-cover'}`
+  const bg = contain && media.bg ? { backgroundColor: media.bg } : undefined
 
   if (media.type === 'video') {
     // The video only mounts while its card is in front and the section is in view,
     // so it starts from the beginning each time you arrive on it.
     return playing ? (
-      <video src={media.src} poster={media.poster} className={fill} autoPlay muted loop playsInline aria-hidden="true" />
+      <video src={media.src} poster={media.poster} className={fill} style={bg} autoPlay muted loop playsInline aria-hidden="true" />
     ) : (
-      <img src={media.poster} alt="" aria-hidden="true" className={fill} />
+      <img src={media.poster} alt="" aria-hidden="true" className={fill} style={bg} />
     )
   }
-  return <img src={media.src} alt={media.alt || title} className={`${fill} object-top`} loading="lazy" />
+  return <img src={media.src} alt={media.alt || title} className={`${fill} object-top`} style={bg} loading="lazy" />
 }
 
 export default function ProjectCard({ project, offset, playing, onSelect }) {
